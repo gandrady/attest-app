@@ -1,0 +1,11 @@
+geoid,name,short_name,entity_type,state,population,domains,data_source
+4752006,Metro Nashville–Davidson County,Metro Nashville,consolidated,TN,715884,nashville.gov,census_cog_2022
+4751560,City of Murfreesboro,Murfreesboro,municipality,TN,152769,murfreesborotn.gov,census_cog_2022
+4727740,City of Franklin,Franklin,municipality,TN,83454,franklintn.gov,census_cog_2022
+4716540,Town of Collierville,Collierville,municipality,TN,51324,colliervilletn.gov,census_cog_2022
+4700200,Town of Adamsville,Adamsville,municipality,TN,2208,,census_cog_2022
+4799999,Williamson County Schools,Williamson Schools,school_district,TN,,wcs.edu,census_cog_2022
+4788888,Harpeth Valley Utilities District,Harpeth Valley UD,special_district,TN,,hvud.com,census_cog_2022
+0667000,City of San Francisco,San Francisco,consolidated,CA,873965,sf.gov,census_cog_2022
+3651000,City of New York,New York,municipality,NY,8804190,nyc.gov,census_cog_2022
+BADROW,,,bogus_type,ZZ,notanumber,,census_cog_2022
